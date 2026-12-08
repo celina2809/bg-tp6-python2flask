@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="table_container">
+        {# Formulaire envoyé à /deletePerson en POST slide 131 #}
+        <form action="{{ url_for('deletePerson') }}" method="POST">
+            <div class="form_group">
+                <label class="form_label" for="form_id">ID:</label>
+                <input type="number" name="id" id="form_id" class="form_field" min="1" required>
+            </div>
+
+            <div id="container_btn">
+                <button type="submit" class="btn-del">Supprimer</button>
+                <a href="{{ url_for('index') }}" class="btn-consol">Annuler</a>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="table_container">
+        <table id="table_persons">
+            <tr>
+                <th>N°</th>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Points</th>
+            </tr>
+            {# Boucle Jinja  #}
+            {% for p in persons %}
+            <tr>
+                {# Numéro calculé auto #}
+                <td class="col_number">{{ loop.index }}</td>
+                <td class="col_text">{{ p.nom }}</td>
+                <td class="col_text">{{ p.prenom }}</td>
+                <td class="col_number">{{ p.points }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        {# Variables envoyées par app.py  #}
+        <div id="container_summary">
+            <p id="p1">{{ lignes }} ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Total point(s)= {{ points }}</p>
+        </div>
+
+        {# Des liens remplacent les boutons onclick #}
+            <a class="btn-consol" href="/dataJson">Console Tableau</a>
+            <a class="btn-del" href="/formDelete">Supprimer</a>
+            <a class="btn-add" href="/formAdd">Ajouter</a>
+        </div>
+    </div>
+</body>
+
+</html>

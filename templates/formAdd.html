@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="table_container">
+        {# 131 SLIDE ENVOYE  DONNEES PAR POST #}
+        <form action="{{ url_for('addPerson') }}" method="POST">
+            <div class="form_group">
+                <label class="form_label" for="form_nom">Nom:</label>
+                <input type="text" name="nom" id="form_nom" class="form_field" required>
+            </div>
+            <br>
+            <div class="form_group">
+                <label class="form_label" for="form_prenom">Prénom:</label>
+                <input type="text" name="prenom" id="form_prenom" class="form_field" required>
+            </div>
+            <br>
+            <div class="form_group">
+                <label class="form_label" for="form_points">Points:</label>
+                <input type="number" name="points" id="form_points" class="form_field" min="0" required>
+            </div>
+
+            <div id="container_btn">
+                <button type="submit" class="btn-add">Ajouter</button>
+                <a href="{{ url_for('index') }}" class="btn-del">Annuler</a>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

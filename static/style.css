@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+#table_container {
+    width: 80%;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Calibri, Arial, sans-serif;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+table {
+    width: 100%;
+    font-size: 14px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #0077b6;
+    border: 1px solid #ddd;
+    color: #fff;
+    padding: 8px;
+    text-align: center;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 60px;
+}
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    color: #555;
+    font-size: 13px;
+    padding: 8px 10px;
+}
+#container_summary p { margin: 0; }
+#p2 { flex: 1; text-align: center; }
+
+#form_container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0;
+}
+.form_group { display: flex; align-items: center; gap: 6px; }
+.form_label { font-weight: bold; font-size: 13px; }
+.form_field { width: 120px; padding: 5px; border: 1px solid #ccc; border-radius: 3px; }
+
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 12px 0;
+}
+.btn-add, .btn-del, .btn-consol,.btn-all {
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.btn-add    { background: #00a651; }
+.btn-del    { background: #ff0000; }
+.btn-consol { background: #b8860b; }
+.btn-all    { background: #d56bb5; }  /* EXTRA 2 : bouton "Tout selectionner" (coche toutes les cases) */
+/* Les liens n'ont pas de soulignement et ressemblent à des boutons (slide ??) */
+#container_btn a { text-decoration: none; }

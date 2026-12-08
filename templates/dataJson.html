@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Données JSON</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="table_container">
+        <p>{{ texte }}</p>
+
+        <div id="container_btn">
+            <a href="{{ url_for('index') }}" class="btn-consol">Retour</a>
+        </div>
+    </div>
+
+    <script>
+        // Affichage du même JSON dans la console du navigateur 
+        console.log({{ resultat | tojson }});
+    </script>
+</body>
+
+</html>
